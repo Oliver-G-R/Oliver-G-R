@@ -29,23 +29,29 @@ Soy de México y trabajo en HeyKai. Hago sitios web y automatizaciones con n8n. 
 
 **Desarrollo**
 
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript">
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Astro-0D1117?style=for-the-badge&amp;logo=astro&amp;logoColor=BC52EE" alt="Astro">
-<img src="https://img.shields.io/badge/NestJS-0D1117?style=for-the-badge&amp;logo=nestjs&amp;logoColor=E0234E" alt="NestJS">
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=699ECA" alt="PostgreSQL">
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python">
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Astro-0D1117?style=for-the-badge&amp;logo=astro&amp;logoColor=BC52EE" alt="Astro">
+  <img src="https://img.shields.io/badge/NestJS-0D1117?style=for-the-badge&amp;logo=nestjs&amp;logoColor=E0234E" alt="NestJS">
+  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=699ECA" alt="PostgreSQL">
+</p>
 
 **IA y automatización**
 
-<img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&amp;logo=n8n&amp;logoColor=EA4B71" alt="n8n">
-<img src="https://img.shields.io/badge/OpenRouter-0D1117?style=for-the-badge&amp;logo=openrouter&amp;logoColor=white" alt="OpenRouter">
-<img src="https://img.shields.io/badge/Agentes%20LLM-0D1117?style=for-the-badge" alt="Agentes LLM">
+<p>
+  <img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&amp;logo=n8n&amp;logoColor=EA4B71" alt="n8n">
+  <img src="https://img.shields.io/badge/OpenRouter-0D1117?style=for-the-badge&amp;logo=openrouter&amp;logoColor=white" alt="OpenRouter">
+  <img src="https://img.shields.io/badge/Agentes%20LLM-0D1117?style=for-the-badge" alt="Agentes LLM">
+</p>
 
 **Infraestructura**
 
-<img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux">
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker">
-<img src="https://img.shields.io/badge/Traefik-0D1117?style=for-the-badge&amp;logo=traefikproxy&amp;logoColor=24A1C1" alt="Traefik">
-<img src="https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=F38020" alt="Cloudflare">
-<img src="https://img.shields.io/badge/GitHub%20Actions-0D1117?style=for-the-badge&amp;logo=githubactions&amp;logoColor=2088FF" alt="GitHub Actions">
+<p>
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker">
+  <img src="https://img.shields.io/badge/Traefik-0D1117?style=for-the-badge&amp;logo=traefikproxy&amp;logoColor=24A1C1" alt="Traefik">
+  <img src="https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=F38020" alt="Cloudflare">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-0D1117?style=for-the-badge&amp;logo=githubactions&amp;logoColor=2088FF" alt="GitHub Actions">
+</p>
