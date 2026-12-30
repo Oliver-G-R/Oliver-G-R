@@ -19,7 +19,7 @@ Soy de México y trabajo en HeyKai. Hago sitios web y automatizaciones con n8n. 
 - <img src="https://reku.mx/apple-touch-icon.png" width="26" height="26" align="center" alt=""> **[Reku](https://reku.mx)** · Mi SaaS, en construcción<br>
   Junta en un solo lugar el WhatsApp, la tarjeta de lealtad, las reseñas y los códigos QR de un negocio local. Ya tiene lista de espera.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/red-de-saberes-dark.png"><img src="./assets/red-de-saberes.png" width="26" height="26" align="center" alt=""></picture> **[Red de Saberes](https://redsaberes.org)** · Desarrollador<br>
-  Desarrollo y mantengo su plataforma de divulgación científica. Usa Next.js y Strapi.
+  Me encargo de su plataforma de divulgación científica, hecha con Next.js y Strapi.
 - **Empresa mexicana de imprenta** · Automatización e IA<br>
   Armé un sistema multiagente en n8n que atiende por WhatsApp, conectado al CRM.
 - **Docencia y divulgación tecnológica** · Ponente e instructor<br>
